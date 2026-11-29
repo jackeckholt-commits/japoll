@@ -3911,3 +3911,46 @@ body.mobile-menu-open {
 }
 
 .trend-margin em { font-variant-numeric: tabular-nums; }
+
+/* A quieter homepage between election cycles. */
+.post-election-home .hero { max-width: 820px; }
+.post-election-home .hero h1 {
+  max-width: 15ch;
+  margin-inline: auto;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 1.02;
+}
+.offseason-status {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 7px 13px;
+  border: 1px solid rgba(159, 211, 255, 0.2);
+  border-radius: 999px;
+  color: var(--baby-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.offseason-archive-link { margin-top: 22px; }
+.offseason-content { max-width: 800px; padding-bottom: 64px; }
+.offseason-ballot { display: block; min-height: 0 !important; padding: clamp(24px, 4vw, 38px) !important; }
+.offseason-card-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+.offseason-card-heading h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.6rem); }
+.offseason-card-heading > span, .offseason-updated, .archive-saved-date { color: var(--light-gray); font-size: 0.85rem; }
+.offseason-ballot .homepage-values-only-row { margin-top: 30px; }
+.offseason-ballot .homepage-metric-footer { margin-top: 28px; }
+.offseason-updated { margin: 22px 0 0; }
+.archive-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.archive-card { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; min-height: 240px; padding: 28px; text-decoration: none; }
+.archive-card h2 { margin: 0; }
+.archive-totals { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 800; }
+.archive-card .card-action { margin-top: auto; }
+.archive-saved-date { margin-top: 24px; text-align: center; }
+.archive-notice { margin: 0 0 24px; color: var(--light-gray); font-size: 0.85rem; text-align: center; }
+.archive-notice a { color: var(--baby-blue); }
+@media (max-width: 760px) {
+  .archive-grid { grid-template-columns: 1fr; }
+  .archive-card { min-height: 0; gap: 16px; }
+  .offseason-ballot .homepage-metric-footer { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .offseason-ballot .averaging-disclaimer { width: auto; max-width: 100%; text-align: left; }
+}

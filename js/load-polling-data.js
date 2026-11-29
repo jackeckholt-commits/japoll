@@ -260,7 +260,7 @@ function formatSourceStatus(source) {
   }
 
   if (source.scrapeStatus === "live" && source.included === true) {
-    return "Live source";
+    return "Last verified result";
   }
 
   if (source.scrapeStatus === "fallback") {
@@ -349,6 +349,7 @@ async function loadPollingData() {
   });
 
   setText("[data-updated-at]", new Date(data.updatedAt).toLocaleString());
+  setText("[data-updated-date]", new Date(data.updatedAt).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }));
 }
 
 function updateSourceLink(type, source) {

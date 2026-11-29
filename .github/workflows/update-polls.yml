@@ -2,9 +2,7 @@ name: Update polling data
 
 on:
   workflow_dispatch:
-  schedule:
-    # Runs every 2 days at 10:17 UTC.
-    - cron: "17 10 */2 * *"
+  # Scheduled updates are paused after the 2026 election.
 
 permissions:
   contents: write

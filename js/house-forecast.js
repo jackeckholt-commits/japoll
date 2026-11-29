@@ -31,7 +31,7 @@ function formatUpdatedDate(value) {
 
 function formatSourceStatus(source) {
   const date = formatUpdatedDate(source.updated);
-  if (source.scrapeStatus === "live") return `Live source${date ? ` · Updated ${date}` : ""}`;
+  if (source.scrapeStatus === "live") return `Saved source${date ? ` · Updated ${date}` : ""}`;
   if (source.scrapeStatus === "fallback") return `Previous values${date ? ` · From ${date}` : ""}`;
   return date ? `Updated ${date}` : "Source update unavailable";
 }

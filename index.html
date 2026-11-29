@@ -1,131 +1,48 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="#09131b" name="theme-color"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#09131b"/>
 <title>National Poll Tracker</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet"/>
 <link href="styles.css" rel="stylesheet"/>
-<link href="ui-polish.css?v=20260717-mobile-3" rel="stylesheet"/>
+<link href="ui-polish.css?v=20261129" rel="stylesheet"/>
 </head>
-<body>
+<body class="post-election-home">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="page-shell">
-<header class="site-header">
-<div class="container">
-<nav class="top-nav">
-<a class="logo" href="index.html">National Poll Tracker</a>
-<button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-<span>Menu</span>
-<i aria-hidden="true"></i>
-</button>
-<div class="nav-links" id="primary-navigation"><a href="methodology.html">About the Project</a>
-<a href="national-averages.html">National Averages</a>
-<a href="trump-approval.html">Trump Approval</a>
-<a href="senate.html">Senate</a>
-<a href="governor.html">Governor</a>
-<a href="house.html">House</a>
-<a href="analysis.html">Analysis</a>
-<a href="methodology.html#contact">Contact</a>
-</div>
-</nav>
+<header class="site-header"><div class="container">
+<nav class="top-nav"><a class="logo" href="index.html">National Poll Tracker</a><button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span>Menu</span><i aria-hidden="true"></i></button><div class="nav-links" id="primary-navigation">
+<a href="index.html">Home</a>
+<a href="national-averages.html">Generic Ballot</a>
+<a href="archive.html">2026 Archive</a>
+<a href="methodology.html">About the Project</a>
+</div></nav>
 <section class="hero">
-<h1>The State of the Race</h1>
-<p class="intro">
-            An average of averages built to give a clearer picture of the national political landscape.
-          </p><p class="homepage-trend-explainer">Plus/minus badges show each percentage’s change since last week.</p>
+<span class="offseason-status">Between elections</span>
+<h1>Stay tuned for the next election.</h1>
+<p class="intro">The 2026 midterms are over. We’re taking a break—thanks for following along.</p>
+<a class="prediction-builder-button offseason-archive-link" href="archive.html">Final 2026 predictions <span aria-hidden="true">→</span></a>
 </section>
-</div>
-</header>
-<main class="container" id="main-content">
-<section class="homepage-analysis-feature" data-homepage-analysis aria-labelledby="homepage-analysis-title" id="analysis-feature">
-<div class="homepage-analysis-copy">
-<div class="homepage-analysis-meta"><span data-homepage-analysis-category>Analysis</span><time data-homepage-analysis-date></time></div>
-<h2 id="homepage-analysis-title" data-homepage-analysis-title>Latest analysis</h2>
-<p data-homepage-analysis-excerpt>Original posts, race updates, and a closer look at the political landscape.</p>
-<a class="homepage-analysis-link" data-homepage-analysis-link href="analysis.html">Read more <span aria-hidden="true">→</span></a>
-</div>
-</section>
-<section class="dashboard-grid" id="dashboard">
-<div class="homepage-card-guide homepage-card-guide-top"><span>Click the boxes below to see more</span></div><a class="card metric-card major-card generic-ballot clickable-card" href="national-averages.html">
-<h3>Generic Congressional Ballot</h3>
+</div></header>
+<main class="container offseason-content" id="main-content">
+<a class="card metric-card major-card generic-ballot clickable-card offseason-ballot" href="national-averages.html">
+<div class="offseason-card-heading"><h2>Generic Congressional Ballot</h2><span>Last saved average</span></div>
 <div class="metric-number-row generic-number-row homepage-values-only-row">
-<div class="number-item">
-<span>Democrats</span>
-<div class="homepage-metric-value"><strong class="dem-number" data-generic-dem="">47.1%</strong><span class="mini-weekly-change is-neutral" data-weekly-mini="generic-democrats">—</span></div>
-</div>
-<div class="number-item">
-<span>Republicans</span>
-<div class="homepage-metric-value"><strong class="rep-number" data-generic-rep="">42.7%</strong><span class="mini-weekly-change is-neutral" data-weekly-mini="generic-republicans">—</span></div>
-</div>
+<div class="number-item"><span>Democrats</span><div class="homepage-metric-value"><strong class="dem-number" data-generic-dem>—</strong></div></div>
+<div class="number-item"><span>Republicans</span><div class="homepage-metric-value"><strong class="rep-number" data-generic-rep>—</strong></div></div>
 </div>
 <div class="homepage-metric-footer">
-<p class="algorithm-note" data-generic-adjustment="">Algorithm adjustment: D+1.6 — change since last week.</p>
+<p class="algorithm-note" data-generic-adjustment>Algorithm adjustment: D+1.6</p>
 <small class="averaging-disclaimer">Percentages may not total 100% because each average is calculated separately.</small>
 </div>
+<p class="offseason-updated">Updates paused · Last updated <span data-updated-date>—</span></p>
 </a>
-<a class="card metric-card major-card approval-card clickable-card" href="trump-approval.html">
-<h3>Trump Approval Rating</h3>
-<div class="approval-number-row homepage-values-only-row">
-<div class="number-item">
-<span>Approve</span>
-<div class="homepage-metric-value"><strong class="approve-number" data-trump-approve="">38.5%</strong><span class="mini-weekly-change is-neutral" data-weekly-mini="approval-approve">—</span></div>
-</div>
-<div class="number-item">
-<span>Disapprove</span>
-<div class="homepage-metric-value"><strong class="disapprove-number" data-trump-disapprove="">58.3%</strong><span class="mini-weekly-change is-neutral" data-weekly-mini="approval-disapprove">—</span></div>
-</div>
-</div>
-<div class="homepage-metric-footer homepage-metric-footer-end">
-<small class="averaging-disclaimer">Percentages may not total 100% because each average is calculated separately.</small>
-</div>
-</a>
-<article class="card homepage-link-card about-summary-card map-tools-card"><h3>Map tools</h3>
-<p>Create your prediction, then see how it could unfold on election night.</p><div class="map-tools-actions"><a class="card-action" href="map-maker.html">Create a map</a><a class="card-action" href="election-night.html">Run simulation</a></div></article>
-<a class="card homepage-link-card clickable-card senate-summary-card" data-editorial-prediction="senate" href="senate.html"><h3>Senate Races</h3>
-<div class="race-mini-score race-mini-score-polished">
-<div class="race-mini-side dem-side race-mini-stat"><span class="race-mini-kicker">Dems</span><strong class="race-mini-value" data-editorial-dem>51</strong></div>
-<div class="race-mini-divider race-mini-divider-polished">/</div>
-<div class="race-mini-side rep-side race-mini-stat"><span class="race-mini-kicker">GOP</span><strong class="race-mini-value" data-editorial-rep>49</strong></div>
-</div>
-<div class="race-balance-bar" aria-hidden="true"><i class="dem" data-balance-dem></i><i class="rep" data-balance-rep></i><b></b></div>
-<span class="card-action" data-editorial-label>Projected Senate seats</span></a>
-<a class="card homepage-link-card clickable-card governor-summary-card" data-editorial-prediction="governor" href="governor.html"><h3>Governor Races</h3>
-<div class="race-mini-score race-mini-score-polished">
-<div class="race-mini-side dem-side race-mini-stat"><span class="race-mini-kicker">Dems</span><strong class="race-mini-value" data-editorial-dem>25</strong></div>
-<div class="race-mini-divider race-mini-divider-polished">/</div>
-<div class="race-mini-side rep-side race-mini-stat"><span class="race-mini-kicker">GOP</span><strong class="race-mini-value" data-editorial-rep>25</strong></div>
-</div>
-<div class="race-balance-bar" aria-hidden="true"><i class="dem" data-balance-dem></i><i class="rep" data-balance-rep></i><b></b></div>
-<span class="card-action" data-editorial-label>Projected governorships</span></a>
-<a class="card homepage-link-card clickable-card house-summary-card" data-editorial-prediction="house" href="house.html"><h3>House Races</h3>
-<div class="race-mini-score race-mini-score-polished house-mini-score">
-<div class="race-mini-side dem-side race-mini-stat"><span class="race-mini-kicker">Dems</span><strong class="race-mini-value" data-editorial-dem>230</strong></div>
-<div class="race-mini-side rep-side race-mini-stat"><span class="race-mini-kicker">GOP</span><strong class="race-mini-value" data-editorial-rep>205</strong></div>
-</div>
-<div class="house-mini-bar" aria-hidden="true">
-<div class="house-mini-bar-track">
-<div class="house-mini-bar-fill house-mini-bar-fill-dem" style="width:52.87%"></div>
-<div class="house-mini-bar-fill house-mini-bar-fill-rep" style="width:47.13%"></div>
-</div>
-<div class="house-mini-bar-marker"></div>
-<div class="house-mini-bar-label">218 to win</div>
-</div>
-<span class="card-action" data-editorial-label>Based on current averages</span></a>
-</section>
 </main>
-<footer class="site-footer">
-<div class="container footer-inner">
-<p>National Poll Tracker</p>
-<p>State of the Race</p>
-</div>
-</footer>
+<footer class="site-footer"><div class="container footer-inner"><p>National Poll Tracker</p><p>See you next election.</p></div></footer>
 </div>
 <script src="js/load-polling-data.js"></script>
-<script src="js/editorial-content.js?v=20260713-3"></script>
 <script src="js/site-nav.js"></script>
-<script src="js/dog-mascot.js?v=20260712-11"></script>
 </body>
 </html>

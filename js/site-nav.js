@@ -7,18 +7,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!nav || !toggle || !links) return;
 
+  // Keep navigation focused while the site is between elections.
+  links.replaceChildren();
   const addNavigationLink = (href, label) => {
-    if (links.querySelector(`a[href="${href}"]`)) return;
     const link = document.createElement("a");
     link.href = href;
     link.textContent = label;
     if (window.location.pathname.endsWith(`/${href}`)) link.setAttribute("aria-current", "page");
-    const contactLink = links.querySelector('a[href*="#contact"]');
-    links.insertBefore(link, contactLink || null);
+    links.appendChild(link);
   };
 
-  addNavigationLink("map-maker.html", "Map Maker");
-  addNavigationLink("election-night.html", "Simulation");
+  addNavigationLink("index.html", "Home");
+  addNavigationLink("national-averages.html", "Generic Ballot");
+  addNavigationLink("archive.html", "2026 Archive");
+  addNavigationLink("methodology.html", "About the Project");
+
+  const page = window.location.pathname.split("/").pop();
+  if (["senate.html", "house.html", "governor.html", "trump-approval.html", "national-averages.html", "election-night.html", "map-maker.html"].includes(page)) {
+    const notice = document.createElement("p");
+    notice.className = "archive-notice";
+    notice.append("Updates paused · ");
+    const archiveLink = document.createElement("a");
+    archiveLink.href = "archive.html";
+    archiveLink.textContent = "2026 prediction archive";
+    notice.append(archiveLink);
+    document.querySelector("main")?.prepend(notice);
+  }
 
   nav.setAttribute("aria-label", "Primary navigation");
   toggle.setAttribute("aria-label", "Open navigation menu");

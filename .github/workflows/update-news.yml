@@ -2,9 +2,7 @@ name: Update political news
 
 on:
   workflow_dispatch:
-  schedule:
-    # Refreshes the Analysis news links throughout the day.
-    - cron: "43 */4 * * *"
+  # Scheduled updates are paused after the 2026 election.
 
 permissions:
   contents: write
